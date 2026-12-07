@@ -47,8 +47,8 @@ requires-dist = [
     { name = "flask-compress", specifier = "==1.26" },
     { name = "flask-wtf", specifier = "==1.3.0" },
     { name = "google-cloud", specifier = "==0.34.0" },
-    { name = "google-cloud-datastore", specifier = "==2.27.1" },
-    { name = "google-cloud-storage", specifier = "==3.17.2" },
+    { name = "google-cloud-datastore", specifier = "==2.27.2" },
+    { name = "google-cloud-storage", specifier = "==3.17.3" },
     { name = "gunicorn", specifier = "==26.2.0" },
     { name = "prometheus-flask-exporter", specifier = "==0.23.2" },
     { name = "pyyaml", specifier = "==6.0.4" },
@@ -503,7 +503,7 @@ wheels = [
 
 [[package]]
 name = "google-cloud-datastore"
-version = "2.27.1"
+version = "2.27.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "google-api-core", extra = ["grpc"] },
@@ -513,14 +513,14 @@ dependencies = [
     { name = "proto-plus" },
     { name = "protobuf" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/56/59/5f4d7cdef2f76fea060c17450e05023163a9f33fd4e47679c2d1a9cc2b88/google_cloud_datastore-2.27.1.tar.gz", hash = "sha256:222b97123b625a5c06dada2e99e9b493a2f9cdaf08a634847edbd47342fa8c64", size = 268022, upload-time = "2026-11-12T14:16:41.699Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/d3/db/1dd61f061d0190a629fb48bb5a2dd4e8363ec897d6f6950ca59649595ad3/google_cloud_datastore-2.27.2.tar.gz", hash = "sha256:d792bcc1cde6555c6ec179c41b82d0b2e56beddf7cf0b5dd2f43a1291083bacd", size = 268999, upload-time = "2026-12-04T01:26:11.806Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/84/cd/9808a02fc6550bb6ceed7ec59e4760339058d7b128a0d6dc9ce00eb50b72/google_cloud_datastore-2.27.1-py3-none-any.whl", hash = "sha256:ea511320ab4d35ebe4cf2b3fb297329febe442e4be00d9012b7113d357824942", size = 208454, upload-time = "2026-11-12T14:16:40.023Z" },
+    { url = "https://files.pythonhosted.org/packages/4e/cd/ce59cbcdfe77b02648743e25c97a35d1b2ab7d3eefde388f7d5c6ab9245d/google_cloud_datastore-2.27.2-py3-none-any.whl", hash = "sha256:77d03bedc0d62f89406b585418bb4a890c09b4bc8b48832d72519d4489cb265c", size = 208585, upload-time = "2026-12-04T01:26:10.154Z" },
 ]
 
 [[package]]
 name = "google-cloud-storage"
-version = "3.17.2"
+version = "3.17.3"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "google-api-core" },
@@ -530,9 +530,9 @@ dependencies = [
     { name = "google-resumable-media" },
     { name = "requests" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/32/88/b90f3c94896ee5a8ae3eda9af98a6847c395eb15e9917fb43ffeb48a584e/google_cloud_storage-3.17.2.tar.gz", hash = "sha256:ef92d6520abd37c757a962f8702c72786ff833f8d5aa6ebeb528a0688189f64c", size = 17359031, upload-time = "2026-11-23T18:19:56.097Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/16/a7/9a5b57ff1934f4a617462df49d38d62a25b846cc053cf69f3ad8a5cad2bd/google_cloud_storage-3.17.3.tar.gz", hash = "sha256:521afd82fe5e4b160fa1a884e3dad60fa3b557e9fe2068f2951e4f5b0a5e0603", size = 17372042, upload-time = "2026-12-04T02:00:56.742Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/94/00/0fe4cb53eb14046ad9ea5462f683491a43128646b6d3656cb3f58e337a77/google_cloud_storage-3.17.2-py3-none-any.whl", hash = "sha256:5d5a1d0c9d6a4f96180a35a958bbfe81bf57ad2fab87e4ee9f78117b8d5f5f68", size = 346718, upload-time = "2026-11-23T18:19:54.215Z" },
+    { url = "https://files.pythonhosted.org/packages/43/39/ebbc46df3f75a27af3cb1009f4bc99b16bc9b8ce9a1f11195d15cdf98b6b/google_cloud_storage-3.17.3-py3-none-any.whl", hash = "sha256:33c18ec306f75c8e7f2e82b560849dd5d33bc5732ca2158531518fdcf8465ab9", size = 349397, upload-time = "2026-12-04T02:00:54.844Z" },
 ]
 
 [[package]]
