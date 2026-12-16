@@ -3,7 +3,7 @@ name = "alchemyst"
 version = "0.1.0"
 description = "My university chemistry notes, on the internet"
 readme = "README.md"
-requires-python = "~=3.14.0"
+requires-python = "~=3.15.0"
 dependencies = [
     "cryptography==51.0.1",
     "dacite==1.9.3",
@@ -38,3 +38,7 @@ alchemyst = "alchemyst:main"
 [build-system]
 requires = ["hatchling"]
 build-backend = "hatchling.build"
+
+[tool.uv]
+# Matches Renovate's UV_EXCLUDE_NEWER; newer uv refuses a lock with exclude-newer-span when nothing sets a cutoff
+exclude-newer = "3 days"
